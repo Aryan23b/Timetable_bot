@@ -110,7 +110,7 @@ async def handle_buttons(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # -------- Main --------
 def main():
-    TOKEN = os.getenv("BOT_TOKEN")
+    TOKEN = os.getenv("BOT_TOKEN").strip()
     if not TOKEN:
         raise ValueError("BOT_TOKEN environment variable not set")
 
